@@ -24,6 +24,13 @@
 - [烟波钓叟赋](烟波钓叟赋)
 </details>
 
+<details>
+<summary>人生哲理</summary>
+
+- [莫生气](莫生气)
+
+</details>
+
 ### 生成tree
 > 生成是本地GBK格式的，手动转下UTF-8
 ```
